@@ -100,7 +100,7 @@ st.dataframe(
     comparison_df.style.format(
         {c: "{:.4f}" for c in comparison_df.columns if c != "ML Model Name"}
     ),
-    use_container_width=True,
+    width='stretch',
 )
 
 st.markdown("---")
@@ -153,7 +153,7 @@ def show_single_model(model_name):
     result_df["Probability(default=1)"] = proba.round(4)
 
     st.subheader(f"🔎 Predictions — {model_name}")
-    st.dataframe(result_df.head(50), use_container_width=True)
+    st.dataframe(result_df.head(50), width='stretch')
     st.caption(f"Showing first 50 of {len(result_df)} predictions.")
 
     if not has_labels:
@@ -193,7 +193,7 @@ def show_single_model(model_name):
         report = classification_report(
             y_true, preds, target_names=["No Default", "Default"], output_dict=True
         )
-        st.dataframe(pd.DataFrame(report).transpose().round(3), use_container_width=True)
+        st.dataframe(pd.DataFrame(report).transpose().round(3), width='stretch')
 
 
 if model_choice == "All Models (compare)":
@@ -214,7 +214,7 @@ if model_choice == "All Models (compare)":
         live_df = pd.DataFrame(rows)
         st.dataframe(
             live_df.style.format({c: "{:.4f}" for c in live_df.columns if c != "ML Model Name"}),
-            use_container_width=True,
+            width='stretch',
         )
         best_model = live_df.loc[live_df["MCC"].idxmax(), "ML Model Name"]
         st.info(f"🏆 Best performing model on this data (by MCC): **{best_model}**")
