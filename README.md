@@ -1,6 +1,9 @@
 # Credit Card Default Prediction — Classification Model Comparison
 
-M.Tech (AIML/DSE) — Machine Learning — Assignment 2
+**Name:** Arun Kumar K
+**BITS ID No.:** 2022AA05152
+**Program:** M.Tech in AI/ML (WILP)
+**Course:** Machine Learning — Assignment 2
 
 ## a. Problem Statement
 
@@ -34,7 +37,7 @@ Streamlit web application.
 
 ## c. GitHub Repository Link
 
-`[ >>> REPLACE WITH YOUR ACTUAL GITHUB REPO URL AFTER PUSHING, e.g. https://github.com/<your-username>/ml-assignment2-credit-default <<< ]`
+[https://github.com/arunramkrish/ml-assignment2-credit-default](https://github.com/arunramkrish/ml-assignment2-credit-default)
 
 Repository contains: `app.py`, `train_models.py`, `requirements.txt`, this `README.md`, `test_data.csv`, and `model/` (all 5 trained models + scaler + metadata).
 
@@ -104,4 +107,4 @@ streamlit run app.py
 
 ## Live Streamlit App Link
 
-`[ >>> REPLACE WITH YOUR STREAMLIT COMMUNITY CLOUD URL AFTER DEPLOYING <<< ]`
+[https://ml-assignment2-credit-default-2022aa05152.streamlit.app/](https://ml-assignment2-credit-default-2022aa05152.streamlit.app/)
